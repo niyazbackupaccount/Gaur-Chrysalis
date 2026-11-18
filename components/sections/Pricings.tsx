@@ -32,14 +32,14 @@ export default function Pricing() {
   const customPricingData: PricingTier[] = [
     {
       type: "3 BHK Apartments",
-      price: "₹ 1.39 Cr* (₹ 8,499/- Sq.Ft.)", // 👈 Clean, presentable price line update
+      price: "₹ 1.39 Cr* (₹ 8,999/- Sq.Ft.)", // 👈 Clean, presentable price line update
       size: "1550 Sq. ft.",
       ctaText: "Download Floor Plan",
     },
     {
       type: "4 BHK Apartments",
-      price: "₹ On Request",
-      size: "1950 Sq. ft.",
+      price: "₹ 1.70 Cr* (₹ 8,999/- Sq.Ft.)",
+      size: "2495 Sq. ft.",
       ctaText: "Download Floor Plan",
     },
   ];
